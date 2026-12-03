@@ -66,8 +66,6 @@ Import-Csv sample/sample_manifest.csv | ForEach-Object {
 python benchmark.py --images sample/images --annotations sample/sample_annotations.json --out rerun
 ```
 
-The manifest was fixed before inference. Images were drawn from COCO val2017 with seed 2026, sampling from lists ordered by image ID. Each scene group contains three landscape and two portrait images. Sparse images contain 1–3 eligible reference boxes and crowded images contain 8–12. Timings may vary when you rerun the benchmark. [Word report](Object%20Detection%20Benchmark.docx)
-
-For GitHub, upload `benchmark.py`, this `README.md`, and the Word report. Add `sample-results.zip` to make the reported measurements and references available. Keep your local environment, model cache, and private input photos out of the repository.
+The manifest was fixed before inference. Images were drawn from COCO val2017 with seed 2026, sampling from lists ordered by image ID. Each scene group contains three landscape and two portrait images. Sparse images contain 1–3 eligible reference boxes and crowded images contain 8–12. Timings may vary when you rerun the benchmark.
 
 The original data and scoring definitions come from COCO, and the model weights come from Torchvision. [COCO 2017 detection dataset](https://cocodataset.org/dataset/detection-2017.htm) · [COCO validation annotation archive](https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip) · [COCO evaluation documentation](https://cocodataset.org/dataset/detection-eval.htm) · [Torchvision pretrained weights](https://docs.pytorch.org/vision/stable/models.html)
